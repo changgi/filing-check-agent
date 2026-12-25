@@ -1,0 +1,17 @@
+{
+  "name": "filing-check-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "신청자·사업자 프로필과 행정·인허가·신고 서류 묶음을 대조해 접수 전에 보완할 서류만 근거와 보완 카드로 알리고, 기한 만료·직접 제출·허용 오차·이상 없음은 조용히 통과시키며, 거절은 규칙이 되어 과거 32개 시나리오 회귀시험을 통과해야만 살아남는 행정 서류 사전 검수 에이전트",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "bench": "node scripts/benchmark.mjs",
+    "bench:gate": "node scripts/benchmark.mjs --gate",
+    "corpus": "node scripts/build_corpus.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
