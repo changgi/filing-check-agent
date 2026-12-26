@@ -3,6 +3,7 @@
 // 32개 시나리오(신청자/사업자 프로필 1명 + 제출 서류 4건 = 128건)를 조립해 docs/data/scenarios.js 로 쓴다.
 // mustFlag(정답 알림)는 사람이 적어 두고, 엔진(analyzeFiling)이 같은 판정을 내는지 생성 시점에 교차 확인한다.
 //
+// nextsast:ignore-file ULTRA-PII-KR-005 — 이 생성기가 만드는 상호·대표자·사업자번호는 전부 가상의 시험 데이터(실인물·실사업자와 무관)
 //   node scripts/build_corpus.mjs
 
 import { writeFileSync } from 'node:fs';
@@ -158,7 +159,7 @@ export const SPECS = [
   S('F01', 'identity',
     '세종 분식집 영업신고 — 신청서 상호가 사업자등록증과 다름(보완 1)',
     'Sejong snack bar filing — business name on the form differs from registration (1 correction)',
-    P({ id: 'F01', label: '세종 분식집 대표 소담', labelEn: 'Sodam — snack bar owner in Sejong', bizName: '무늬김밥', ceo: '김소담', bizNo: '123-45-67890', address: '세종특별자치시 한누리대로 123', area: 45, industry: '휴게음식점', filingType: '영업신고', interests: ['휴게음식점', '분식', '식품'] }),  // nextsast:ignore ULTRA-PII-KR-005 — 가상 시험 코퍼스의 예시 사업자번호(실인물·실사업자 아님)
+    P({ id: 'F01', label: '세종 분식집 대표 소담', labelEn: 'Sodam — snack bar owner in Sejong', bizName: '무늬김밥', ceo: '김소담', bizNo: '123-45-67890', address: '세종특별자치시 한누리대로 123', area: 45, industry: '휴게음식점', filingType: '영업신고', interests: ['휴게음식점', '분식', '식품'] }),
     [
       doc('A1', { title: '식품영업신고서', titleEn: 'Food Business Filing Form', docType: '신청서', office: 'sejong', deadlineDays: 5, docBizName: '무늬분식',
         checklist: ['상호를 사업자등록증과 같게 정정 — "무늬김밥"', '정정한 신청서를 다시 출력해 대표자 날인'],
