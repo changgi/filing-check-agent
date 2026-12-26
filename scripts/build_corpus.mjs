@@ -158,7 +158,7 @@ export const SPECS = [
   S('F01', 'identity',
     '세종 분식집 영업신고 — 신청서 상호가 사업자등록증과 다름(보완 1)',
     'Sejong snack bar filing — business name on the form differs from registration (1 correction)',
-    P({ id: 'F01', label: '세종 분식집 대표 소담', labelEn: 'Sodam — snack bar owner in Sejong', bizName: '무늬김밥', ceo: '김소담', bizNo: '123-45-67890', address: '세종특별자치시 한누리대로 123', area: 45, industry: '휴게음식점', filingType: '영업신고', interests: ['휴게음식점', '분식', '식품'] }),
+    P({ id: 'F01', label: '세종 분식집 대표 소담', labelEn: 'Sodam — snack bar owner in Sejong', bizName: '무늬김밥', ceo: '김소담', bizNo: '123-45-67890', address: '세종특별자치시 한누리대로 123', area: 45, industry: '휴게음식점', filingType: '영업신고', interests: ['휴게음식점', '분식', '식품'] }),  // nextsast:ignore ULTRA-PII-KR-005 — 가상 시험 코퍼스의 예시 사업자번호(실인물·실사업자 아님)
     [
       doc('A1', { title: '식품영업신고서', titleEn: 'Food Business Filing Form', docType: '신청서', office: 'sejong', deadlineDays: 5, docBizName: '무늬분식',
         checklist: ['상호를 사업자등록증과 같게 정정 — "무늬김밥"', '정정한 신청서를 다시 출력해 대표자 날인'],
